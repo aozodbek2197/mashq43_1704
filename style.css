@@ -1,0 +1,24 @@
+/* 1-mashq */
+button:hover {
+    background-color: red;
+}
+/* 2-mashq */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+/* 3-mashq */
+.container {
+    display: flex;
+}
+/* 4-mashq */
+.container {
+    display: flex;
+    flex-direction: column;
+}
+/* 5-mashq */
+div {
+    border-radius: 20px;
+}
